@@ -5,6 +5,18 @@ chain, an exact round-win distribution with the max-win cap, a 250M-spin Monte C
 three RTP variants tuned by reel strips only, and an Excel PAR sheet whose live formulas reproduce
 the Python RTP.
 
+## Results
+
+RTP (return to player) is the share of all bets that the game pays back over time.
+
+| Version | Exact RTP | Simulated RTP, 250M spins | 95% interval | Hit rate |
+|---|---|---|---|---|
+| 96 | 96.00% | 95.98% | 95.93% to 96.04% | 56.1% |
+| 94 | 94.00% | 93.95% | 93.89% to 94.00% | 55.2% |
+| 92 | 92.00% | 92.01% | 91.95% to 92.07% | 53.1% |
+
+The exact value is inside the simulated interval for all three versions. Free spins start about once in 120 spins.
+
 ## Game
 - 5 reels × 3 rows, 20 fixed lines, total bet = 20 credits (1 credit per line).
 - WILD on reels 2–4 only, substitutes for everything except STAR, no pay of its own.
